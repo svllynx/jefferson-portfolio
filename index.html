@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jefferson Sevillano — Web Developer · Automations · Video Editor</title>
+  <meta name="description" content="Jefferson Sevillano builds fast websites, business automations, and sharp video edits. Web development, no-code/low-code automation, and post-production." />
+  <meta name="author" content="Jefferson Sevillano" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Jefferson Sevillano — Web Dev · Automations · Video Editor" />
+  <meta property="og:description" content="I build fast websites, business automations, and sharp video edits." />
+  <meta property="og:image" content="og.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236366f1'/%3E%3Ctext x='16' y='22' font-size='18' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EJS%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ====== NAV ====== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand">
+      <span class="brand-mark">JS</span>
+      <span class="brand-name">Jefferson Sevillano</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-cta">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" id="navToggle">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ====== HERO ====== -->
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow">Available for freelance &amp; collaborations</p>
+        <h1 class="hero-title">
+          I build <span class="grad">fast websites</span>,
+          smart <span class="grad">automations</span>,
+          and sharp <span class="grad">video edits</span>.
+        </h1>
+        <p class="hero-sub">
+          Hi, I'm Jefferson — a web developer, automation builder, and video editor.
+          I help brands and creators ship things that look great, run themselves, and convert.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn btn-primary">View my work</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch →</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>3</strong><span>disciplines</span></li>
+          <li><strong>20+</strong><span>projects shipped</span></li>
+          <li><strong>&lt;1s</strong><span>load times</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ====== SERVICES ====== -->
+    <section class="section" id="services">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">What I do</p>
+          <h2>Three crafts, one obsession with quality.</h2>
+        </header>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">&lt;/&gt;</div>
+            <h3>Web Development</h3>
+            <p>Responsive, fast, accessible sites and web apps. Landing pages, portfolios, dashboards, and headless storefronts.</p>
+            <ul class="tag-list">
+              <li>HTML/CSS/JS</li><li>React</li><li>Next.js</li><li>Tailwind</li><li>Vercel</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">⚙︎</div>
+            <h3>Automations</h3>
+            <p>No-code / low-code systems that remove busywork — lead capture, CRM sync, notifications, scraping, and AI agents.</p>
+            <ul class="tag-list">
+              <li>n8n</li><li>Make</li><li>Zapier</li><li>APIs / Webhooks</li><li>OpenAI</li>
+            </ul>
+          </article>
+          <article class="card">
+            <div class="card-icon">▶</div>
+            <h3>Video Editing</h3>
+            <p>Short-form and long-form edits with motion, captions, and pacing built to hold attention and drive action.</p>
+            <ul class="tag-list">
+              <li>Premiere Pro</li><li>After Effects</li><li>DaVinci</li><li>CapCut</li><li>Sound design</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== WORK ====== -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <header class="section-head">
+          <p class="kicker">Selected work</p>
+          <h2>Projects across the three crafts.</h2>
+        </header>
+
+        <div class="filters" role="tablist" aria-label="Filter projects">
+          <button class="filter active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter" data-filter="web" role="tab" aria-selected="false">Web</button>
+          <button class="filter" data-filter="automation" role="tab" aria-selected="false">Automations</button>
+          <button class="filter" data-filter="video" role="tab" aria-selected="false">Video</button>
+        </div>
+
+        <div class="grid" id="projectGrid">
+          <!-- ↓↓↓ EDIT THESE: replace with your real projects ↓↓↓ -->
+          <article class="project" data-cat="web">
+            <div class="project-thumb" data-emoji="🛒"></div>
+            <div class="project-body">
+              <span class="project-tag">Web</span>
+              <h3>E-commerce Landing Page</h3>
+              <p>High-converting product page with a sub-second load and a 7% CTA rate.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live ↗</a>
+                <a href="#" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="automation">
+            <div class="project-thumb" data-emoji="🤖"></div>
+            <div class="project-body">
+              <span class="project-tag">Automation</span>
+              <h3>Lead-to-CRM Pipeline</h3>
+              <p>n8n workflow that captures form leads, enriches them, and syncs to the CRM with Slack alerts.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Case study ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="video">
+            <div class="project-thumb" data-emoji="🎬"></div>
+            <div class="project-body">
+              <span class="project-tag">Video</span>
+              <h3>Brand Short-Form Reel</h3>
+              <p>30-second promo with kinetic captions and sound design — 200k+ organic views.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Watch ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="web">
+            <div class="project-thumb" data-emoji="📊"></div>
+            <div class="project-body">
+              <span class="project-tag">Web</span>
+              <h3>Analytics Dashboard</h3>
+              <p>React + chart components turning raw API data into a clean, real-time client dashboard.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live ↗</a>
+                <a href="#" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="automation">
+            <div class="project-thumb" data-emoji="✉️"></div>
+            <div class="project-body">
+              <span class="project-tag">Automation</span>
+              <h3>AI Outreach Sequencer</h3>
+              <p>Scrapes prospects, writes personalized first lines with AI, and schedules a 4-step cadence.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Case study ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-cat="video">
+            <div class="project-thumb" data-emoji="🎞️"></div>
+            <div class="project-body">
+              <span class="project-tag">Video</span>
+              <h3>YouTube Long-Form Edit</h3>
+              <p>12-minute talking-head edit with b-roll, motion graphics, and retention-driven pacing.</p>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Watch ↗</a>
+              </div>
+            </div>
+          </article>
+          <!-- ↑↑↑ EDIT THESE ↑↑↑ -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== ABOUT ====== -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about-photo" aria-hidden="true">
+          <div class="about-avatar">JS</div>
+        </div>
+        <div class="about-text">
+          <p class="kicker">About</p>
+          <h2>One person who can take an idea from blank page to published.</h2>
+          <p>
+            I'm Jefferson Sevillano. I sit at the intersection of design, code, and motion —
+            which means I can build the site, wire up the automation behind it, and cut the
+            video that markets it, without three separate handoffs.
+          </p>
+          <p>
+            I care about speed (both load times and turnaround), clean systems, and work that
+            actually moves a number for the client. If you have something to ship, I'd love to help.
+          </p>
+          <div class="about-skills">
+            <div><h4>Build</h4><p>JavaScript · React · Next.js · Tailwind · Git</p></div>
+            <div><h4>Automate</h4><p>n8n · Make · Zapier · REST APIs · OpenAI</p></div>
+            <div><h4>Edit</h4><p>Premiere Pro · After Effects · DaVinci · CapCut</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact">
+        <header class="section-head">
+          <p class="kicker">Contact</p>
+          <h2>Let's build something.</h2>
+          <p class="contact-lead">Tell me about your project and I'll get back within 24 hours.</p>
+        </header>
+
+        <!-- Works as plain mailto out of the box. To collect submissions,
+             create a free form at https://formspree.io and paste your endpoint
+             into the form's action attribute (see README). -->
+        <form class="contact-form" action="mailto:jeffersonsevillano2004@gmail.com" method="post" enctype="text/plain" id="contactForm">
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" required placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@email.com" />
+          </div>
+          <div class="field field-full">
+            <label for="message">Project details</label>
+            <textarea id="message" name="message" rows="5" required placeholder="What do you want to build, automate, or edit?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send message</button>
+        </form>
+
+        <div class="contact-direct">
+          <a href="mailto:jeffersonsevillano2004@gmail.com">jeffersonsevillano2004@gmail.com</a>
+          <div class="socials">
+            <a href="#" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+            <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" target="_blank" rel="noopener" aria-label="YouTube">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Jefferson Sevillano</span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
